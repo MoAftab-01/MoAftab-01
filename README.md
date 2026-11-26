@@ -20,3 +20,4 @@ Contributing improvements to [Kestra](https://github.com/kestra-io/kestra), an o
 - ✅ **[Merged PR #22606](https://github.com/kestra-io/kestra/pull/22606)** — Added seven unit tests for the AI Copilot DiffView, covering YAML comparison, read-only configuration, editor bindings, and empty-flow scenarios.
 - 🔄 **[Open PR #21807](https://github.com/kestra-io/kestra/pull/21807)** — Proposed safer metadata cleanup after failed AI flow and dashboard generation, with regression tests.
 
+.
